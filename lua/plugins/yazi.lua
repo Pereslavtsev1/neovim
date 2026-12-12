@@ -1,3 +1,4 @@
+---@type LazySpec
 return {
   "mikavilpas/yazi.nvim",
   version = "*", -- use the latest stable version
@@ -15,7 +16,7 @@ return {
     },
     {
       -- Open in the current working directory
-      "<leader>+",
+      "<leader>=",
       "<cmd>Yazi cwd<cr>",
       desc = "Open the file manager in nvim's working directory",
     },
